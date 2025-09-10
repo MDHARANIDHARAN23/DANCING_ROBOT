@@ -1,0 +1,186 @@
+.main{
+    border: 5px;
+    height: 800px;
+    border-color: black;
+    width: 950px;
+    border-radius: 100px;
+    border-style: solid;
+    
+}
+.upper{
+    width: 250px;
+    height: 250px;
+    background-color:red;
+    border-radius: 200px 200px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.lefteye{
+    border: 5px;
+    height: 20px;
+    background-color:white;
+    width: 20px;
+    border-radius: 100% 100% 100% 100% ;
+    
+}
+.righteye{
+    border: 5px;
+    height: 20px;
+    background-color:white;
+    width: 20px;
+    border-radius: 100% 100% 100% 100% ;
+    
+}
+.middle{
+    display: flex;
+    justify-content:center;
+    gap: 30px;
+
+}
+.stomach{
+    width: 200px;
+    height: 300px;
+    background-color:red;
+    border-radius:0 0 30% 30%;
+    padding-right: 50px;
+}
+.leftarm{
+    border: 5px;
+    height: 200px;
+    background-color:red;
+    width: 35px;
+    border-radius: 20px;
+}
+.rightarm{
+    border: 5px;
+    height: 200px;
+    background-color:red;
+    width: 35px;
+    border-radius: 20px;
+    
+}
+.lower{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+    gap: 45px;
+    position: relative;
+    bottom: 35px;
+}
+.leftleg{
+    border: 5px;
+    height: 150px;
+    background-color:red;
+    width: 35px;
+    border-radius:0 0 20px 20px;
+
+}
+.rightleg{
+    border: 5px;
+    height: 150px;
+    background-color:red;
+    width: 35px;
+    border-radius:0 0 20px 20px;
+
+}
+.main:hover .upper{
+    animation: u 1s infinite;
+}
+@keyframes u{
+    0%{
+       width: 200px;
+    }
+    50%{
+       width: 250px; 
+    }
+    100%{
+       width: 200px;
+    }
+}
+.main:hover .righteye{
+    animation: r3 1s infinite;
+}
+@keyframes r3{
+     0%{
+       transform: translate(0px); 
+    }
+    50%{
+       transform: translate(-30px);
+    }
+    100%{
+       transform: translate(0px); 
+    }
+
+}
+.main:hover .stomach{
+    animation: s 1s infinite;
+
+}
+@keyframes s{
+    0%{
+       transform: rotate(0deg); 
+    }
+    100%{
+       transform: rotate(1800deg); 
+    }
+}
+.main:hover .leftarm{
+    animation: l1 1s infinite;
+    transform-origin: top;
+}
+@keyframes l1{
+    0%{
+       transform: rotate(0deg); 
+    }
+    50%{
+       transform: rotate(90deg); 
+    }
+    100%{
+       transform: rotate(0deg); 
+    }
+}
+.main:hover .rightarm{
+    animation: r1 1s infinite;
+    transform-origin: top;
+}
+@keyframes r1{
+    0%{
+       transform: rotate(0deg); 
+    }
+    50%{
+       transform: rotate(-90deg); 
+    }
+    100%{
+       transform: rotate(0deg); 
+    }
+}
+.main:hover .leftleg{
+    animation: l2 1s infinite;
+}
+@keyframes l2{
+    0%{
+       transform: rotate(0deg); 
+    }
+    50%{
+       transform: rotate(20deg); 
+    }
+    100%{
+       transform: rotate(0deg); 
+    }
+}
+.main:hover .rightleg{
+    animation: r2 1s infinite;
+}
+@keyframes r2{
+    0%{
+       transform: rotate(0deg); 
+    }
+    50%{
+       transform: rotate(-20deg); 
+    }
+    100%{
+       transform: rotate(0deg); 
+    }
+}
